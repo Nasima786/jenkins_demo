@@ -1,0 +1,13 @@
+pipeline {
+    agent any
+
+    stages {
+        stage('Run Script') {
+            steps {
+                sh 'echo "Running script from GitHub"'
+                sh 'chmod +x script.sh'
+                sh './script.sh'
+            }
+        }
+    }
+}
